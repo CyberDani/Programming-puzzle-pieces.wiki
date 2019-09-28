@@ -1,4 +1,3 @@
-# Online resources
 #### Practice programming by solving puzzles 
 
 - [Codingame](https://www.codingame.com/home)
@@ -20,7 +19,7 @@ Free resources:
 - [Hackr](https://hackr.io)
 
 Paid alternatives:
-- [Pluralight](https://pluralsight.com)
+- [Pluralsight](https://pluralsight.com)
 - [Udemy](https://www.udemy.com)
 - [edx](https://www.edx.org)
 - [Treehouse](https://teamtreehouse.com)
