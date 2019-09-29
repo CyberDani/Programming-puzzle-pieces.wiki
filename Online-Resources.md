@@ -1,6 +1,5 @@
-You can find here some general resources which I know and many of them use also. For a more complete list please take a look at the following awesome work:
-
-- [Huge collection of free programming books](https://github.com/EbookFoundation/free-programming-books)
+#### Developer forums:
+- [Stack Overflow](https://stackoverflow.com)
 
 #### Practice programming by solving puzzles 
 
@@ -35,10 +34,11 @@ Paid alternatives:
 - [Codecademy](https://www.codecademy.com)
 
 #### Freely accessible books
+- [Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
+- [Great collection of several books](https://github.com/vpreethamkashyap/Library)
 - [Algorithms by Jeff Erickson](http://jeffe.cs.illinois.edu/teaching/algorithms/)
 - [Physically Based Rendering:From Theory To Implementation](http://www.pbr-book.org)
-- [Great collection of several books](https://github.com/vpreethamkashyap/Library)
 - [Software architecture](http://aosabook.org/en/index.html)
 
-Personal recommendations for good books:
-- [greatest C++ books](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
+#### Personal recommendations for good books:
+- [Greatest C++ books on every level](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
