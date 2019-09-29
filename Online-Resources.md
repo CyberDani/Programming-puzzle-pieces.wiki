@@ -7,6 +7,7 @@
 - [Codewars](https://www.codewars.com)
 - [Synacor Challenge](https://challenge.synacor.com/)
 - [Checkio](https://checkio.org)
+- [FreeCodeCamp](https://www.freecodecamp.com/)
 - [Corewar](https://corewar.co.uk)
 - [RoboCode](https://robocode.sourceforge.io)
 
