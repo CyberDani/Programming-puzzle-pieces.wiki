@@ -13,7 +13,7 @@
 #### Learn online by yourself
 Free resources:
 - [MIT courses](https://ocw.mit.edu/courses/find-by-topic/)
-- [MIT Computer Science and Artificial Intelligence Laboratory](http://courses.csail.mit.edu)
+- [MIT CS and AI Laboratory](http://courses.csail.mit.edu)
 - [Harvard courses](https://www.youtube.com/watch?v=0JUN9aDxVmI&list=PL2SOU6wwxB0uP4rJgf5ayhHWgw7akUWSf)
 - [Cybrary](https://www.cybrary.it)
 - [NDC Conferences](https://www.youtube.com/channel/UCTdw38Cw6jcm0atBPA39a0Q/videos)
