@@ -41,4 +41,4 @@ Paid alternatives:
 - [Software architecture](http://aosabook.org/en/index.html)
 
 #### Personal recommendations for good books:
-- [Greatest C++ books on every level](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
+- [Greatest C++ books for every level](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
