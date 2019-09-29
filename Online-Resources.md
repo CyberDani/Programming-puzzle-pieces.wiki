@@ -35,7 +35,7 @@ Paid alternatives:
 
 #### Freely accessible books
 - [Freely available programming books](https://github.com/EbookFoundation/free-programming-books)
-- [Great collection of several books](https://github.com/vpreethamkashyap/Library)
+- [Another collection of great books](https://github.com/vpreethamkashyap/Library)
 - [Algorithms by Jeff Erickson](http://jeffe.cs.illinois.edu/teaching/algorithms/)
 - [Physically Based Rendering:From Theory To Implementation](http://www.pbr-book.org)
 - [Software architecture](http://aosabook.org/en/index.html)
