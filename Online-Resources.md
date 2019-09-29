@@ -1,3 +1,7 @@
+You can find here some general resources which I know and many of them use also. For a more complete list please take a look at the following awesome work:
+
+- [Huge collection of free programming books](https://github.com/EbookFoundation/free-programming-books)
+
 #### Practice programming by solving puzzles 
 
 - [Codingame](https://www.codingame.com/home)
@@ -36,5 +40,5 @@ Paid alternatives:
 - [Great collection of several books](https://github.com/vpreethamkashyap/Library)
 - [Software architecture](http://aosabook.org/en/index.html)
 
-Recommendations for good books:
+Personal recommendations for good books:
 - [greatest C++ books](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
