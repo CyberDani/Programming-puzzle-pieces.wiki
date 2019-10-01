@@ -1,6 +1,9 @@
 #### Developer forums:
 - [Stack Overflow](https://stackoverflow.com)
 
+### Similar projects
+- [Web developer roadmap](https://github.com/kamranahmedse/developer-roadmap)
+
 #### Practice programming by solving puzzles 
 
 - [Codingame](https://www.codingame.com/home)
