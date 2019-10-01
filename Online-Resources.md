@@ -1,7 +1,7 @@
 #### Developer forums:
 - [Stack Overflow](https://stackoverflow.com)
 
-### Similar projects
+#### Similar projects
 - [Web developer roadmap](https://github.com/kamranahmedse/developer-roadmap)
 
 #### Practice programming by solving puzzles 
