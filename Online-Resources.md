@@ -19,6 +19,7 @@
 
 #### Learn online by yourself
 Free resources:
+- [450 free online courses from TOP universities](https://www.freecodecamp.org/news/here-are-380-ivy-league-courses-you-can-take-online-right-now-for-free-9b3ffcbd7b8c/)
 - [MIT courses](https://ocw.mit.edu/courses/find-by-topic/)
 - [MIT CS and AI Laboratory](http://courses.csail.mit.edu)
 - [Harvard courses](https://www.youtube.com/watch?v=0JUN9aDxVmI&list=PL2SOU6wwxB0uP4rJgf5ayhHWgw7akUWSf)
