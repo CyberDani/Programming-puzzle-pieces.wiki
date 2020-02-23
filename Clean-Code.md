@@ -1,4 +1,4 @@
-## Some highlighted quotes from the first pages
+## Highlighted quotes from the first pages
 
 "_Making your code readable is as important as making it executable._"
 
