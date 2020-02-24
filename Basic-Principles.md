@@ -1,4 +1,4 @@
-[:notebook: Book review : {Robert C. Martin : Clean code}](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/Clean-Code)
+[:notebook: Book summary : {Robert C. Martin : Clean code}](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/Clean-Code)
 
 [[ Click here to open the image in FULL SCREEN ]](https://raw.githubusercontent.com/CyberDani/Programming-puzzle-pieces/master/Principles.png)
 
