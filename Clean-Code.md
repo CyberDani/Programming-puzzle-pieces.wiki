@@ -143,7 +143,7 @@ ___
 
 ___
 
-## 2. Functions
+## 3. Functions
 ### Small
 
 "_The first rule of functions is that they should be small. The second rule of functions is that they should be smaller than that._"
