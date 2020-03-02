@@ -140,3 +140,52 @@ ___
 ### Don't Add Gratuitous Context
 
 "_Shorter names are generally better than longer ones, so long as they are clear. Add no more context to a name than is necessary._"
+
+___
+
+## 2. Functions
+### Small
+
+"_The first rule of functions is that they should be small. The second rule of functions is that they should be smaller than that._"
+
+"_In the eighties we used to say that a function should be no bigger than a screen-full. [...] when VT100 screens were 24 lines by 80 columns [..]_"
+
+"_Functions should hardly ever be 20 lines long._"
+
+### Blocks and Indenting
+
+"_[..] blocks within if statements, else statements, while statements, and so on should be one line long. Probably that line should be a function call. Not only does this keep the enclosing function small, but it also adds documentary value because the function called within the block can have a nicely descriptive name._"
+
+"_Therefore, the indent level of a function should not be greater than on or two._"
+
+### Do One Thing
+
+"_FUNCTIONS SHOULD DO ONE THING. THEY SHOULD DO IT WELL. THEY SHOULD DO IT ONLY._"
+
+"_[...] steps of the function are one level of abstraction below the stated name of the function._"
+
+"_After all, the reason we write functions is to decompose a larger concept (in other words, the name of the function) into a set of steps at the next level of abstraction._"
+
+"_So, another way to know that a function is doing more than \"one thing\" is if you can extract another function from it with a name that is not merely a restatement of its implementation._"
+
+### Sections within Functions
+
+"_Functions that do one thing cannot be reasonably divided into sections._"
+
+### One Level of Abstraction per Function
+
+"_In order to make sure our functions are doing \"one thing\", we need to make sure that the statements within our functions are all at the same level of abstraction._"
+
+### Reading Code from Top to Bottom: The Stepdown Rule
+
+"_We want the code to read like a top-down narrative. We want every function to be followed by those at the next level of abstraction so that we can read the program, descending one level of abstraction at a time as we read down the list of functions. I call this The Stepdown Rule._"
+
+"_Making the code read like a top-down set of TO paragraphs is an effective technique for keeping the abstraction level consistent._"
+
+### Switch Statements
+
+"_By their nature, switch statements always do N things. [And, of course, if/else chains as well]_"
+
+"_[...] we can make sure that each switch statement is buried in a low-level class and is never repeated._"
+
+"_There are several problems [...] First, it's large [...], it will grow. Second, it very clearly does more than one thing. Third, it violates the Single Responsibility Principle (SRP) [...] But most the worst problem with this function is that that there are an unlimited number of other functions that will have the same structure._"
