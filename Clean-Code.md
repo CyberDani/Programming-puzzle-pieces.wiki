@@ -189,3 +189,71 @@ ___
 "_[...] we can make sure that each switch statement is buried in a low-level class and is never repeated._"
 
 "_There are several problems [...] First, it's large [...], it will grow. Second, it very clearly does more than one thing. Third, it violates the Single Responsibility Principle (SRP) [...] But most the worst problem with this function is that that there are an unlimited number of other functions that will have the same structure._"
+
+### Use Descriptive Names
+
+"_The smaller and more focused a function is, the easier it is to choose a descriptive name._"
+
+"_Don't be afraid to make a name long. A long descriptive name is better than a short enigmatic name. A long descriptive name is better than a long descriptive comment._"
+
+"_Choosing descriptive names will clarify the design of the module in your mind and help you to improve it. It is not at all uncommon that hunting for a good name results in a favorable restructuring of the code._"
+
+"_Be consistent in your names. Use the same phrases, nouns, and verbs in the function names you choose for your modules._"
+
+### Function Arguments
+
+"_The ideal number of arguments for a function is zero (niladic). [...] More than three (polyadic) requires very special justification - and then shouldn't be used anyway._"
+
+"_Arguments are even harder from a testing point of view._"
+
+### Common Monadic Forms
+
+"_There are two very common reasons to pass a single argument into a function. You may asking a question about that argument [...] Or You may be operating on that argument, transforming it into something else and returning it._"
+
+"_These two uses are what readers expect when they see a function. You should choose names that make the distinction clear, and always use the two forms in a consistent context._"
+
+### Flag Arguments
+
+"_Flag arguments are ugly. Passing a boolean into a function is a truly terrible practice._"
+
+"_[...] this function does more than one thing. It does one thing if the flag is true and another if the flag is false._"
+
+### Dyadic Functions
+
+"_The parts we ignore are where the bugs will hide._" :green_heart:
+
+"_There are times, of course, where two arguments are appropriate. [...] [for example] ordered components of a single value!_"
+
+"_Dyads aren't evil, and you will certainly have to write them. However, you should be aware that they come at a cost and should take advantage of what mechanisms may be available to you to convert them into monads._"
+
+### Triads
+
+"_The issues of ordering, pausing, and ignoring are more than doubled. I suggest you think very carefully before creating a triad._"
+
+### Argument Objects
+
+"_When a function seems to need more than two or three arguments, it is likely that some of those arguments ought to be wrapped into a class of their own. [Data Transfer Object Design Pattern]_"
+
+### Argument Lists
+
+"_If the variable arguments [in a variable number of arguments] are all treated identically, [...] then they are equivalent to a single argument [...]_"
+
+"_Functions that take variable arguments can be monads, dyads, or even triads. But it would be a mistake to give them more arguments than that._"
+
+### Verbs and Keywords
+
+"_In the case of a monad, the function and argument should form a very nice verb/noun pair. For example, write(name) is very evocative. An even better name might be writeField(name) [...]_"
+
+"_Using this form we encode the names of the arguments into the function name. [...] This strongly mitigates the problem of having to remember the ordering of the arguments._"
+
+### Have No Side Effects
+
+"_Side effects are lies. Your function promises to do one thing, but it also does other hidden things._"
+
+"_Temporal couplings are confusing, especially when hidden as a side effect. If you must have a temporal coupling, you should make it clear in the name of the function._"
+
+### Output Arguments
+
+"_Anything that forces you to check the function signature is equivalent to a double-take. It's a cognitive break and should be avoided._"
+
+"_In general output arguments should be avoided. If your function must change the state of something, have it change of its owning object._"
