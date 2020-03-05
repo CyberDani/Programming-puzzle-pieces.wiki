@@ -257,3 +257,49 @@ ___
 "_Anything that forces you to check the function signature is equivalent to a double-take. It's a cognitive break and should be avoided._"
 
 "_In general output arguments should be avoided. If your function must change the state of something, have it change of its owning object._"
+
+### Command Query Separation
+
+"_Functions should either do something or answer something, but not both. [...] Doing both often leads to confusion._"
+
+"_The real solution is to separate the command from the query so that the ambiguity cannot occur._"
+
+### Prefer Exceptions to Returning Error Codes
+
+"_[...] [error codes] does lead to deeply nested structures. When you return an error code, you create the problem that the caller must deal with the error immediately._"
+
+"_On the other hand, if you use exceptions instead of returned error codes, then the error processing code can be separated from the happy path code and can be simplified._"
+
+### Extract Try/Catch Blocks
+
+"_They confuse the structure of the code and mix error processing with normal processing. So it is better to extract the bodies of the try and catch blocks out into functions of their own._"
+
+### Error Handling is One Thing
+
+"_Functions should do one thing. Error handling is one thing. Thus, a function that handles errors should do nothing else._"
+
+### The Error.java Dependency Magnet
+
+"_Returning error codes usually implies that there is some class or enum in which all the error codes are defined. [...] Classes like this are a dependency magnet; many other classes must import and use them. Thus, when the Error enum changes, all those classes need to be recompiled and redeployed._"
+
+"_When you use exceptions rather than error codes, then new exceptions are derivatives of the exception class. They can be added without forcing any recompilation or redeployment._"
+
+### Don't Repeat Yourself
+
+"_Duplication may be the root of all evil in software._"
+
+"_It would appear that since the invention of the subroutine, innovations in software development have been an ongoing attempt to eliminate duplication from our source code._"
+
+### Structured Programming
+
+"_Dijkstra said that every function, and every block within a function, should have one entry and one exit. [...] those rules serve little [not significant] benefit when functions are very small._"
+
+"_[...] occasional multiple return, break, or continue statements does no harm and can sometimes even be more expressive than the single-entry, single-exit rule._"
+
+"_[...] goto [...] should be avoided._"
+
+### How Do You Write Functions Like This?
+
+"_The first draft might be clumsy and disorganized, so you wordsmith it and restructure it and refine it until it reads the way you want it to read._"
+
+"_So then I massage and refine that code, splitting out functions, changing names, eliminating duplication. I shrink the methods and reorder them. Sometimes I break out whole classes, all the while keeping the tests passing._"
