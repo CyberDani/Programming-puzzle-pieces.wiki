@@ -54,3 +54,19 @@
 ### Amplification
 
 "_A comment may be used to amplify the importance of something that may otherwise seem inconsequential._"
+
+### Javadocs in Public APIs
+
+"_If you are writing a public API, then you should certainly write good javadocs for it. But keep in mind the rest of the advice in this chapter. Javadocs can be just as misleading, nonlocal, and dishonest as any other kind of comment._"
+
+### Bad Comments
+
+"_Usually they are crutches or excuses for poor code or justification for insufficient decisions, amounting to little more than the programmer talking to himself._"
+
+### Mumbling
+
+"_If you decide to write a comment, then spend the time necessary to make sure it is the best comment you can write._"
+
+"_Any comment that forces you to look in another module for the meaning of that comment has failed to communicate to you and is not worth  the bits it consumes._"
+
+### Redundant Comments
