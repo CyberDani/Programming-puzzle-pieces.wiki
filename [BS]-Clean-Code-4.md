@@ -70,3 +70,81 @@
 "_Any comment that forces you to look in another module for the meaning of that comment has failed to communicate to you and is not worth  the bits it consumes._"
 
 ### Redundant Comments
+
+"_Indeed it is less precise than the code and entices the reader to accept that lack of precision in lieu of true understanding._"
+
+### Misleading Comments
+
+[Will cause misunderstandings for programmers when call a function and resulting different behavior than its comment states it would.]
+
+### Mandated Comments
+
+"_It is just plain silly to have a rule that says that every function must have a javadoc [or any other documentation], or every variable must have a comment. Comments like this just clutter up the code, propagate lies, and lend to general confusion and disorganization._"
+
+### Journal Comments
+
+"_Sometimes people add a comment to the start of a module every time they edit it. These comments accumulate as a kind of journal, or log, of every change that has ever been made._"
+
+"_We didn't have source code control systems that did it for us. Nowadays, however, these long journals are just more clutter to obfuscate the module. They should be completely removed._"
+
+### Noise Comments
+
+"_They restate the obvious and provide no new information._"
+
+"_Replace the temptation to create noise with the determination to clean your code. You'll find it makes you a better and happier programmer._"
+
+### Scary Noise
+
+"_Javadocs [and any kind of comments written for a documentation tool] can also be noisy._"
+
+"_They are just redundant noisy comments written out of some misplaced desire to provide documentation. [e.g. copy-paste-edit error]_"
+
+### Don't Use a Comment When You Can Use a Function or a Variable
+
+[Personal recommendation: use comments to explain why that function is in use, when should it be used: answer WHY? instead of WHAT?]
+
+### Position Markers
+
+"_There are rare times when it makes sense to gather certain function together beneath a banner like this. But in general they are clutter that should be eliminated_"
+
+"_use them very sparingly, and only when the benefit is significant. If you overuse banners, they'll fall into the background noise and be ignored._"
+
+### Closing Brace Comments
+
+"_Although this might make sense for long functions with deeply nested structures, it serves only to clutter the kind of small and encapsulated functions that we prefer. So if you find yourself wanting to mark your closing braces, try to shorten your functions instead._"
+
+### Attributions and Bylines
+
+"_Source code control systems are very good at remembering who added what, when. There is no need to pollute the code with little bylines._"
+
+### Commented-Out Code
+
+"_Few practices are as odious as commenting-out code. Don't do this!_"
+
+"_Others who see that commented-out code won't have the courage to delete it._"
+
+### HTML Comments
+
+"_It makes the comments hard to read in the one place where they should be easy to read- the editor/IDE. If comments are going to be extracted by some tool (like Javadoc) to appear in a Web page, then it should be the responsibility of that tool, and not the programmer, to adorn the comments with appropriate HTML._"
+
+### Nonlocal Information
+
+"_If you must write a comment, then make sure it describes the code it appears near. Don't offer systemwide information in the context of a local comment._"
+
+### Too Much Information
+
+"_Don't put interesting historical discussions or irrelevant descriptions of details into your comments._"
+
+### Inobvious Connection
+
+"_The connection between a comment and the code it describes should be obvious._"
+
+"_The purpose of a comment is to explain code that does not explain itself. It is a pity when a comment needs its own explanation._"
+
+### Function Headers
+
+"_Short functions don't need much description. A well-chosen name for a small function that does one thing is usually better than a comment header._"
+
+### Javadocs in Nonpublic Code
+
+"_As useful as javadocs are for public APIs, they are anathema to code that is not intended for public consumption._"
