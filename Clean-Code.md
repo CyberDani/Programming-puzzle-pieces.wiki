@@ -2,3 +2,4 @@
 ### [2. Meaningful Names](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-2)
 ### [3. Functions](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-3)
 ### [4. Comments](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-4)
+### [5. Formatting](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-5)
