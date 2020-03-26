@@ -4,3 +4,4 @@
 ### [4. Comments](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-4)
 ### [5. Formatting](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-5)
 ### [6. Objects and Data Structures](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-6)
+### [7. Error Handling](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-7)
