@@ -53,3 +53,41 @@
 "_Consider writing your threaded code such that each thread exists in its own world, sharing no data with any other thread._"
 
 "_**Recommendation:** Attempt to partition data into independent subsets that can be operated on by independent threads, possibly in different processors._"
+
+❗ [I had skipped a one page content presenting Java solutions to avoid concurrency problems. Search these parts in the book if interested. I don't plan to dive into different programming languages for now.]
+
+### Know Your Execution Models
+
+"_**Bound Resources** - Resources of a fixed size of number used in a concurrent environment._"
+
+"_**Mutual Exclusion** - Only one thread can access shared data or a shared resource at a time._"
+
+"_**Starvation** - One thread or a group of threads is prohibited from proceeding for an excessively long time or forever._"
+
+"_**Deadlock** - Two or more threads waiting for each other to finish. Each thread has a resource that the other thread requires and neither can finish until it gets the other resource._"
+
+"_**Livelock** - Threads in lockstep, each trying to do work but finding another "in the way". Due to resonance, threads continue trying to make progress but are unable to for an excessively long time - or ferever._"
+
+### Producer-Consumer
+
+"_One or more producer threads create some work and place it in a buffer or queue. One or more consumer threads acquire that work from the queue and complete it. The queue between the producers and consumers is a bound resource. This means producers must wait for free space in the queue before writing and consumers must wait until there is something in the queue to consume._"
+
+### Readers-Writers
+
+"_When you have a shared resource that primarily serves as a source of information for readers, but which is occasionally updated by writers, throughput is an issue._"
+
+"_A simple strategy makes writers wait until there are no readers before allowing the writer to perform an update. If there are continuous readers, however, the writers will be starved. On the other hand, if there are frequent writers and they are given priority, throughput will suffer._"
+
+### Dining Philosophers
+
+"_Imagine a number of philosophers sitting around a circular table. A fork is placed to the left of each philosopher. There is a big owl of spaghetti in the center of the table. The philosophers spend their time thinking unless they get hungry. Once hungry, they pick up the forks on either side of them and eat. A philosopher cannot eat unless he is holding two forks. If the philosopher to his right or left is already using one of the forks he needs, h must wait until philosopher finishes eating and puts the forks back down. Once a philosopher eats, he puts both his forks back down on the table and waits until he is hungry again._"
+
+### Beware Dependencies Between Synchronized Methods
+
+"_Avoid using more than one method on a shared object._"
+
+"_**Client-Based Locking** - Have the client lock the server before calling the first method and make sure the lock's extent includes code calling the last method._"
+
+"_**Server-Based Locking** - Within the server create a method that locks the server, calls all the methods, and then unlocks. Have the client call the new method._"
+
+"_**Adapted Server** - create an intermediary that performs the locking. This is an example of server-based locking, where the original server cannot be changed._"
