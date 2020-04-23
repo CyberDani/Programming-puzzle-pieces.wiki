@@ -91,3 +91,72 @@
 "_**Server-Based Locking** - Within the server create a method that locks the server, calls all the methods, and then unlocks. Have the client call the new method._"
 
 "_**Adapted Server** - create an intermediary that performs the locking. This is an example of server-based locking, where the original server cannot be changed._"
+
+### Keep Synchronized Sections Small
+
+"_All sections of code guarded by the same lock are guaranteed to have only one thread executing through them at any given time. Locks are expensive because they create delays and add overhead._"
+
+"_However, expending synchronization beyond the minimal critical sections increases contention and degrades performance._"
+
+### Writing Correct Shut-Down Code Is Hard
+
+"_Graceful shutdown can be hard to get correct. Common problem involve deadlock, with threads waiting for a signal to continue that never comes._"
+
+"_So if you must write concurrent code that involves shutting down gracefully, expect to send much of your time getting the shut-down to happen correctly._"
+
+"_Think about shut-down early and get it working early._"
+
+### Testing Threaded Code
+
+"_Write tests that have the potential to expose problems and then run them frequently, with different programatic configurations and system configurations and load. If tests ever fail, track down the failure._"
+
+### Treat Spurious Failures as Candidate Threading Issues
+
+"_Bugs in threaded code might exhibit their symptoms once in a thousand, or a million, executions._"
+
+"_It is best to assume that on-offs [e.g. cosmic ray, hardware glitch, and so on] do not exist. The longer these "on-offs" are ignored, the more code is built on top of a potentially faulty approach._"
+
+### Get Your Nonthreaded Code Working First
+
+"_Do not try to chase down nonthreading bugs and threading bugs at the same time. Make sure your code works outside of threads._"
+
+### Make Your Threaded Code Pluggable
+
+"_Write the concurrency-supporting code such that it can be run in several configurations:_
+
+* _One thread, several threads, varied as it executes_
+* _Threaded code interacts with something that can be both real or a test double._
+* _Execute with test doubles that run quickly, slowly, variable._
+* _Configure tests so they can run for a number of iterations._"
+
+### Make Your Threaded Code Tunable
+
+"_Early on, find ways to time the performance of your system under different configurations. Allow the number of threads to be easily tuned. Consider allowing it to change while the system is running. Consider allowing self-tuning based on throughput and system utilization._"
+
+### Run with More Threads Than Processors
+
+"_The more frequently your tasks swap, the more likely you'll encounter code that is missing a critical section or causes deadlock._"
+
+### Run on Different Platforms
+
+"_different operating systems have different threading policies, each of which impacts the code's execution._"
+
+"_Run your threaded code on all target platforms early and often._"
+
+### Instrument Your Code to Try and Force Failures
+
+"_How might you increase your chances of catching such rare occurrences? You can instrument your code and force it to run in different orderings by adding calls to methods like Object.wait(), Object.sleep(), Object.yield() and Object.priority()._"
+
+### Hand-Coded
+
+"_You can insert calls to wait(), sleep(), yield(), and priority() in your code by hand._"
+
+"_What we need is a way to do this during testing but not in production. We also need to easily mix up configurations between different runs, which results in increased chances of finding errors in the aggregate._"
+
+### Automated
+
+"_You could use tools like an Aspect-Oriented Framework, CGLIB, or ASM to programmatically instrument your code._"
+
+"_use a simple aspect that randomly selects among doing nothing, sleeping, or yielding._"
+
+"_Use jiggling strategies to ferret out errors._"
