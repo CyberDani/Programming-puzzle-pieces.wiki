@@ -85,3 +85,15 @@
 "_Virtually every author who writes about software design mentions this rule. Dave Thomas and Andy Hunt called it the DRY principle (Don't Repeat Yourself). Kent Beck made it one of the core principles of Extreme Programming and called it: "Once, and only once". Ron Jeffries ranks this rule second, just below getting all the tests to pass._"
 
 "_Every time you see a duplication in the code, it represents a missed opportunity for abstraction. [...] Find and eliminate duplication wherever you can._"
+
+#### G6: Code at Wrong Level of Abstraction
+
+"_We want all the lower level concepts to be in the derivatives and all the higher level concepts to be in the base class._"
+
+"_This rule also pertains to source files, components, and modules. Good software design requires that we separate concepts at different levels and place them in different containers._"
+
+"_The point is that you cannot lie or fake your way out of a misplaced abstraction. Isolating abstractions is one of the hardest things that software developers do, and there is no quick fix when you get it wrong._"
+
+#### G7: Base Classes Depending on Their Derivatives
+
+"_The most common reason for partitioning concepts into base and derivative classes is so that the higher level base class concepts can be independent of the lower level derivative class concepts. Therefore, when we see base classes mentioning the names of their derivatives, we suspect a problem. In general, base classes should know nothing about their derivatives._"
