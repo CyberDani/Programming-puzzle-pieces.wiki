@@ -191,3 +191,40 @@
 "_switch statements are probably appropriate in the parts of the system where adding new functions is more likely than adding new types._"
 
 "_I use the following "ONE SWITCH" rule: There may be no more than one switch statement for a given type of selection. The cases in that switch statement must create polymorphic objects that take the place of other such switch statements in the rest of the system._"
+
+#### G24: Follow Standard Conventions
+
+"_Every team should follow a coding standard based on common industry norms. This coding standard should specify things like where to declare instance variables; how to name classes, methods, and variables; where to put braces; and so on. The team should not need a document to describe these conventions because their code provides the examples._"
+
+#### G25: Replace Magic Numbers with Named Constants
+
+"_This is probably one of the oldest rules in software development. I remember reading it in the late sixties in introductory COBOL, FORTRAN, and PL/1 manuals. In general it is a bad idea to have raw numbers in your code. You should hide them behind well-named constants._"
+
+"_Some constants are so easy to recognize that they don't always need a named constant to hide behind so long as they are used in conjunction with with very self-explanatory code. For example:_
+
+`double milesWalked = feetWalked/5280.0;`"
+
+"_Constants like 3.141592653589793 are also very well known and easily recognizable. However, the chance for error is too great to leave them raw._"
+
+"_The term "Magic Number" does not apply only to numbers. It applies to any token that has a value that is not self-describing._"
+
+#### G26: Be Precise
+
+"_When you make a decision in your code, make sure you make it precisely. Know why you have made it and how you will deal with any exceptions. Don't be lazy about the precision of your decisions._"
+
+"_Ambiguities and imprecision in code are either a result of disagreements or laziness. In either case they should be eliminated._"
+
+#### G27: Structure over Convention
+
+"_Enforce design decisions with structure over convention. Naming conventions are good but they are inferior to structures that force compliance. For example, switch/cases with nicely named enumerations are inferior to base classes with abstract methods. No one is forced to implement the switch/case statement the same way each time; but the base classes do enforce that concrete classes have all abstract methods implemented._"
+
+#### G28: Encapsulate Conditionals
+
+"_Extract functions that explain the intent of the conditional. For example:_
+
+`if (shouldBeDeleted(timer))`
+
+_is preferable to_
+
+`if (timer.hasExpired() && !timer.isRecurrent())`"
+
