@@ -97,3 +97,20 @@
 #### G7: Base Classes Depending on Their Derivatives
 
 "_The most common reason for partitioning concepts into base and derivative classes is so that the higher level base class concepts can be independent of the lower level derivative class concepts. Therefore, when we see base classes mentioning the names of their derivatives, we suspect a problem. In general, base classes should know nothing about their derivatives._"
+
+#### G8: Too Much Information
+
+"_Well defined modules have very small interfaces that allow you to do a lot with a little. Poorly defined modules have wide and deep interfaces that force you too use many different gestures to get simple things done. A well-defined interface does not offer very many functions to depend upon, so coupling is low. A poorly defined interface provides lots of functions that you must call, so coupling is high._"
+
+"_Hide your data. Hide your utility functions. Hide your constants and your temporaries. [...] Concentrate on keeping interfaces very tight and very small. Help keep coupling low by limiting information._"
+
+#### G9: Dead Code
+
+"_Dead code is code that isn't executed._"
+
+"_The problem with dead code is that after awhile it starts to smell. The older it is, the stronger and sourer the odor becomes._"
+
+"_When you find dead code, do the right thing. Give it a decent burial. Delete it from the system._"
+
+#### G10: Vertical Separation
+
