@@ -114,3 +114,67 @@
 
 #### G10: Vertical Separation
 
+"_Variables and function should be defined close to where they are used. Local variables should be declared just above their first usage and should have a small vertical scope._"
+
+"_Private functions should be defined just below their first usage. Private functions belong to the scope of the whole class, but we'd still like to limit vertical distance between the invocations and definitions. Finding a private function should just be a matter of scanning downward from the first usage._"
+
+#### G11: Inconsistency
+
+"_If you do something a certain way, do all similar things in the same way. This goes back to the principle of least surprise. Be careful with the conventions you choose, and once chosen, be careful to continue to follow them. [e.g: class names]_"
+
+#### G12: Clutter
+
+"_Of what use is a default constructor with no implementation? [...] Variables that aren't used, functions that are never called, comments that add no information, and so forth. All these things are clutter and should be removed. Keep your source files clean, well organized, and free of clutter._"
+
+#### G13: Artificial Coupling
+
+"_Things that don't depend upon each other should not be artificially coupled._"
+
+"_In general an artificial coupling is a coupling between two modules that serve no direct purpose._"
+
+"_Take the time to figure out where functions, constants, and variables ought to be declared. Don't just toss them in the most convenient place at hand and then leave them there._"
+
+#### G14: Feature Envy
+
+"_This is one of Martin Fowler's code smells. The methods of a class should be interested in the variables and functions of the class they belong to, and not the variables and functions of other classes. When a method uses accessors and mutators of some other object to manipulate the data within that object, then it envies the scope of the class of that other object. It wishes that it were inside that other class so that it could have direct access to the variables it is manipulating._"
+
+"_we want to eliminate Feature Envy because it exposes the internal of one class to another. Sometimes, however, Feature Envy is a necessary evil._"
+
+#### G15: Selector Arguments
+
+"_There is hardly anything more abominable than a dangling false argument at the end of a function call. [...] Not only is the purpose of a selector argument difficult to remember, each selector argument combines many functions into one._"
+
+"_Of course, selectors need not be boolean. They can be enums, integers, or any other type of argument that is used to select the behavior of the function. In general it is better to have many functions than to pass some code into a function to select the behavior._"
+
+#### G16: Obscured Intent
+
+"_We want code to be as expressive as possible. Run-on expressions, Hungarian notation, and magic numbers all obscure the author's intent._"
+
+"_It is worth taking the time to make the intent of our code visible to our readers._"
+
+#### G17: Misplaced Responsibility
+
+"_One of the most important decisions a software developer can make is where to put code. [e.g. place "PI" constant in Math, Trigonometry or Circle class?]_"
+
+"_The principle of least surprise comes into play here. Code should be placed where a reader would naturally expect it to be._"
+
+"_Sometimes we get "clever" about where to put certain functionality. We'll put it in a function that's convenient for us, but not necessarily intuitive for the reader._"
+
+#### G18: Inappropriate Static
+
+"_Sometimes, however, we write static functions that should not be static._"
+
+"_In general you should prefer nonstatic methods to static methods. When in doubt, make the function nonstatic. If you really want a function to be static, make sure that there is no chance that you'll want it to behave polymorphically._"
+
+#### G19: Use Explanatory Variables
+
+"_Kent Beck wrote about this in his great book Smalltalk Best Practice Patterns and again more recently in his equally great book Implementation Patterns. One of the more powerful ways to make a program readable is to break the calculations up into intermediate values that are held in variables with meaningful names._"
+
+"_More explanatory variables are generally better than fewer. It is remarkable how an opaque module can suddenly become transparent simply by breaking the calculation up into well-named intermediate values._"
+
+#### G20: Function Names Should Say What They Do
+
+"_If you have to look at the implementation (or documentation) of the function to know what it does, then you should work to find a better name or rearrange the functionality so that it can be placed in functions with better names._"
+
+#### G21: Understand the Algorithm
+
