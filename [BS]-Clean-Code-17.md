@@ -178,3 +178,16 @@
 
 #### G21: Understand the Algorithm
 
+"_You think you know the right algorithm for something, but then you wind up fiddling with it, prodding and poking at it, until you get it to "work". How do you know it "works"? Because it passes the test cases you can think of._"
+
+"_Before you consider yourself to be done with a function, make sure you understand how it works. It is not good enough that it passes all the tests. You must know that the solution is correct. Often the best way to gain this knowledge and understanding is to refactor the function into something that is so clean and expressive that it is obvious how it works._"
+
+#### G22: Make Logical Dependencies Physical
+
+"_If one module depends upon another, that dependency should be physical, not just logical. The dependent module should not make assumptions (in other words, logical dependencies) about the module it depends upon. Rather it should explicitly ask that module for all information it depends upon._"
+
+#### G23: Prefer Polymorphism to If/Else or Switch/Case
+
+"_switch statements are probably appropriate in the parts of the system where adding new functions is more likely than adding new types._"
+
+"_I use the following "ONE SWITCH" rule: There may be no more than one switch statement for a given type of selection. The cases in that switch statement must create polymorphic objects that take the place of other such switch statements in the rest of the system._"
