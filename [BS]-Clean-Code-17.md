@@ -284,3 +284,9 @@ public class MoogDiver {
 #### G32: Don't Be Arbitrary
 
 "_Have a reason for the way you structure your code, and make sure that reason is communicated by the structure of the code. If a structure appears arbitrary, others will feel empowered to change it. If a structure appears consistently throughout the system, others will use it and preserve the convention._"
+
+#### G33: Encapsulate Boundary Conditions
+
+"_Boundary conditions are hard to keep track of. Put the processing for them in one place. Don't let them leak all over the code. We don't want swarms of `+1s` and `-1s` scattered hither and yon._"
+
+#### G34: Functions Should Descend Only One Level Of Abstraction
