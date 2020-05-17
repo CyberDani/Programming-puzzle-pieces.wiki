@@ -366,3 +366,17 @@ public class MoogDiver {
 "_Names should describe everything that a function, variable, or class is or does. Don't hide side effects with a name. Don't use a simple verb to describe a function that does more than just that simple action._"
 
 ### Tests
+#### T1: Insufficient Tests
+
+"_A test suite should test everything that could possibly break. The tests are insufficient so long as there are conditions that have not been explored by the tests or calculations that have not been validated._"
+
+#### T2: Use a Coverage Tool!
+
+"_Coverage tools reports gaps in your testing strategy. They make it easy to find modules, classes, and functions that are insufficiently tested._"
+
+#### T3: Don't Skip Trivial Tests
+"_They are easy to write and their documentary value is higher than the cost to produce them._"
+
+#### T4: An ignored Test Is a Question about an Ambiguity
+
+"_We can express our question about the requirements as a test that is commented out, or as a test that annotated with @Ignore. Which you choose depends upon whether the ambiguity is about something that would compile or not._"
