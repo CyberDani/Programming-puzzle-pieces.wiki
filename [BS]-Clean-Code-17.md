@@ -312,3 +312,22 @@ public class MoogDiver {
 "_Rather we want our immediate collaborators to offer all the services we need._"
 
 ### Java
+#### J1: Avoid Long Import Lists by Using Wildcards
+
+"_If you use two or more classes from a package, then import the whole package with `import package.*;`. Long lists of imports are daunting to the reader._"
+
+"_The import statement simply adds the package to the search path when hunting for names. So no true dependency is created by such imports, and they therefore serve to keep our modules less coupled._"
+
+"_There are times when the long list of specific imports can be useful. [...] However, this use for specific imports is very rare._"
+
+#### J2: Don't Inherit Constants
+
+"_I have seen this several times and it always makes me grimace. A programmer puts some constants in an interface and then gains access to those constants by inheriting that interface._"
+
+"_This a hideous practice! The constants are hidden at the top of the interface hierarchy. Ick! Don't use inheritance as a way to cheat the scoping rules of the language. Use a static import instead._"
+
+#### J3: Constants versus Enums
+
+"_Don't keep using the old trick of `public static final int`s. The meaning of ints can get lost. The meaning of enums cannot because they belong to an enumeration that is named. What's more, study the syntax for enums carefully. They can have methods and fields. This makes them very powerful tools that allow much more expression and flexibility than ints._"
+
+### Names
