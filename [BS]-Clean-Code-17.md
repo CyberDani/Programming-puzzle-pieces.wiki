@@ -290,3 +290,25 @@ public class MoogDiver {
 "_Boundary conditions are hard to keep track of. Put the processing for them in one place. Don't let them leak all over the code. We don't want swarms of `+1s` and `-1s` scattered hither and yon._"
 
 #### G34: Functions Should Descend Only One Level Of Abstraction
+
+"_The statements within a function should all be written at the same level of abstraction, which should be one level below the operation described by the name of the function. This may be the hardest of these heuristics to interpret and follow. Though the idea is plain enough, humans are just far too good at seamlessly mixing levels of abstraction._"
+
+"_Separating levels of abstraction is one of the most important functions of refactoring, and it's on of the hardest to do well._"
+
+"_when you break a function along lines of abstraction, you often uncover new lines of abstraction that were obscured by the previous structure._"
+
+#### G35: Keep Configurable Data at High Levels
+
+"_If you have a constant such as a default or configuration value that is known and expected at a high level of abstraction, do not bury it in a low-level function. Expose it as an argument to that low-level function called from the high level function._"
+
+#### G36: Avoid Transitive Navigation
+
+"_In general we don't want a single module to know much about its collaborators. More specifically, if A collaborates with B, and B collaborates with C, we don't want modules that use A to know about C. (For example, we don't want `a.getB().getC().doSomething();`.)_"
+
+"_This is sometimes called the Law of Demeter. The Pragmatic Programmers call it "Writing Shy Code". In either case it comes down to making sure that modules know only about their immediate collaborators and do not know the navigation map of the whole system._"
+
+"it would be difficult to change the design and architecture to interpose a Q between B and C. You'd have to find every instance of `a.getB().getC()` and convert it to `a.getB().getQ().getC()`."
+
+"_Rather we want our immediate collaborators to offer all the services we need._"
+
+### Java
