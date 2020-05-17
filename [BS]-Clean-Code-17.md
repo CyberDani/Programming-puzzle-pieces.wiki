@@ -331,3 +331,38 @@ public class MoogDiver {
 "_Don't keep using the old trick of `public static final int`s. The meaning of ints can get lost. The meaning of enums cannot because they belong to an enumeration that is named. What's more, study the syntax for enums carefully. They can have methods and fields. This makes them very powerful tools that allow much more expression and flexibility than ints._"
 
 ### Names
+#### N1: Choose Descriptive Names
+
+"_Don't be too quick to choose a name. Make sure the name is descriptive. Remember that meanings tend to drift as software evolves, so frequently reevaluate the appropriateness of the names you choose._"
+
+"_Names in software are 90 percent of what make software readable. You need to take the time to choose them wisely and keep them relevant. Names are too important to treat them carelessly._"
+
+"_The power of carefully chosen names is that they overload the structure of the code with description._"
+
+#### N2: Choose Names at the Appropriate Level of Abstraction
+
+"_Don't pick names that communicate implementation; choose names that reflect the level of abstraction of the class or function you are working on. This is hard to do. Again, people are just too good at mixing levels of abstractions. Each time you make a pass over your code, you will likely find some variable that is named at too low a level. You should take the opportunity to change those names when you find them._"
+
+#### N3: Use Standard Nomenclature Where Possible
+
+"_Names are easier to understand if they are based on existing convention or usage. For example, if you are using the DECORATOR pattern, you should use the word Decorator in the names of the decorating classes._"
+
+#### N4: Unambiguous Names
+
+"_Choose names that make the workings of a function or variable unambiguous._"
+
+"_explanatory value outweighs the length._"
+
+#### N5: Use Long Names for Long Scopes
+
+"_The length of a name should be related to the length of the scope. You can use very short variable names for tiny scopes, but for big scopes you should use longer names. Variable names like i and j are just fine if their scope is five lines long._"
+
+#### N6: Avoid Encodings
+
+"_Names should not be encoded with type or scope information. Prefixes as m_ or f are useless in today's environments. Also project and/or subsystem encodings such as vis_ (for visual imaging systems) are distracting and redundant._"
+
+#### N7: Names Should Describe Side-Effects
+
+"_Names should describe everything that a function, variable, or class is or does. Don't hide side effects with a name. Don't use a simple verb to describe a function that does more than just that simple action._"
+
+### Tests
