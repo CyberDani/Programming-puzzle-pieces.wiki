@@ -393,3 +393,11 @@ public class MoogDiver {
 #### T7: Patterns of Failure Are Revealing
 
 "_Sometimes you can diagnose a problem by finding patterns in the way the test cases fail. This is another argument for making the test cases as complete as possible. Complete test cases ordered in a reasonable way, expose patterns._"
+
+#### T8: Test Coverage Patterns Can Be Revealing
+
+"_Looking at the code that is or is not executed by the passing tests gives clues to why the failing tests fail._"
+
+#### T9: Tests Should Be Fast
+
+"_A slow test is a test that won't get run. When things get tight, it's the slow tests that will be dropped from the suite. So do what you must to keep your tests fast._"
