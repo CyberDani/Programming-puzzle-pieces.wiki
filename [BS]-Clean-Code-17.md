@@ -307,7 +307,7 @@ public class MoogDiver {
 
 "_This is sometimes called the Law of Demeter. The Pragmatic Programmers call it "Writing Shy Code". In either case it comes down to making sure that modules know only about their immediate collaborators and do not know the navigation map of the whole system._"
 
-"it would be difficult to change the design and architecture to interpose a Q between B and C. You'd have to find every instance of `a.getB().getC()` and convert it to `a.getB().getQ().getC()`."
+"_it would be difficult to change the design and architecture to interpose a Q between B and C. You'd have to find every instance of `a.getB().getC()` and convert it to `a.getB().getQ().getC()`._"
 
 "_Rather we want our immediate collaborators to offer all the services we need._"
 
