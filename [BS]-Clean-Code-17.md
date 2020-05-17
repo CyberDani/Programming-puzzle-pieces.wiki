@@ -220,7 +220,7 @@
 
 #### G28: Encapsulate Conditionals
 
-"_Extract functions that explain the intent of the conditional. For example:_
+"_Boolean logic is hard enough  Extract functions that explain the intent of the conditional. For example:_
 
 `if (shouldBeDeleted(timer))`
 
@@ -228,3 +228,12 @@ _is preferable to_
 
 `if (timer.hasExpired() && !timer.isRecurrent())`"
 
+#### G29: Avoid Negative Conditionals
+
+"_Negatives are just a but harder to understand than positives. So, when possible, conditionals should be expressed as positives. For example:_
+
+`if (buffer.shouldCompact())`
+
+_is preferable to_ [you can also meet the term "anti-negative" as a synonym for this]
+
+`if (!buffer.shouldNotCompact())`"
