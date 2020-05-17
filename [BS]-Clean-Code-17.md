@@ -237,3 +237,46 @@ _is preferable to_
 _is preferable to_ [you can also meet the term "anti-negative" as a synonym for this]
 
 `if (!buffer.shouldNotCompact())`"
+
+#### G30: Functions Should Do One Thing
+
+"_It is often tempting to create functions that have multiple sections that perform a series of operations. Functions of this kind do more than one thing, and should be converted into many smaller functions, each of which does one thing._"
+
+#### G31: Hidden Temporal Couplings
+
+"_Temporal couplings are often necessary, but you should not hide the coupling. Structure the arguments of your functions such that the order in which they should be called is obvious._"
+
+[Example for hidden temporal coupling from the book:]
+
+```java
+public class MoogDiver {
+  Gradient gradient;
+  List<Spline> splines;
+
+  public void dive(String reason) {
+    saturateGradient();
+    reticulateSplines();
+    diveForMoog(reason);
+  }
+  ...
+}
+```
+
+[Fix for hidden temporal coupling from the book:]
+
+```java
+public class MoogDiver {
+  [these members might be used in other functions but they are no longer used in the dive()function]
+  Gradient gradient;
+  List<Spline> splines;
+
+  public void dive(String reason) {
+    Gradient gradient = saturateGradient();
+    List<Spline> splines = reticulateSplines(gradient);
+    diveForMoog(splines, reason);
+  }
+  ...
+}
+```
+
+"_Each function produces a result that the next function needs, so there is no reasonable way to call them out of order. You might complain that this increases the complexity of the functions, and you'd be right. But that extra syntactic complexity exposes the true temporal complexity of the situation._"
