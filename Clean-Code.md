@@ -14,3 +14,4 @@
 ### [14. Successive Refinement](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-14)
 ### [15. JUnit Internals](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-15)
 ### [16. Refactoring SerialDate](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-16)
+### [17. Smells and Heuristics](https://github.com/CyberDani/Programming-puzzle-pieces/wiki/%5BBS%5D-Clean-Code-17)
